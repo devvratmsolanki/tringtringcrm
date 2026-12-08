@@ -1,0 +1,15 @@
+# dependencies and build output
+node_modules
+.next
+*.tsbuildinfo
+next-env.d.ts
+
+# runtime data, backups and secrets: never in git
+data
+backups
+.env*
+
+# local tooling and personal files
+.DS_Store
+.claude
+WhatsApp Image *.jpeg
